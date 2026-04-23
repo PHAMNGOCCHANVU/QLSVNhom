@@ -32,8 +32,8 @@ x86/
 bld/
 [Bb]bin/
 [Oo]obj/
-[Ll]og/
-[Ll]ogs/
+[Ll]log/
+[Ll]logs/
 
 # Visual Studio 2015/2017 cache/options directory
 .vs/
