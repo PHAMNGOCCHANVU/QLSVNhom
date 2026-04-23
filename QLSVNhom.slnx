@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/QLSVNhom.Client/QLSVNhom.Client.csproj" />
+    <Project Path="src/QLSVNhom.Core/QLSVNhom.Core.csproj" />
+    <Project Path="src/QLSVNhom.Stage2Smoke/QLSVNhom.Stage2Smoke.csproj" />
+  </Folder>
+</Solution>
